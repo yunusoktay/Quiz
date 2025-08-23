@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:quiz/data/questions.dart';
-import 'package:quiz/questions_summary.dart';
+import 'package:quiz/widgets/questions_summary.dart';
 
 class ResultScreen extends StatelessWidget {
   const ResultScreen({

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:quiz/data/questions.dart';
-import 'package:quiz/questions_screen.dart';
-import 'package:quiz/start_screen.dart';
-import 'package:quiz/result_screen.dart';
+import 'package:quiz/screens/questions_screen.dart';
+import 'package:quiz/screens/start_screen.dart';
+import 'package:quiz/screens/result_screen.dart';
 
 class Quiz extends StatefulWidget {
   const Quiz({super.key});
