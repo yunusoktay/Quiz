@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:quiz/widgets/answer_button.dart';
 import 'package:quiz/data/questions.dart';
+import 'package:quiz/utils/colors.dart';
 
 class QuestionsScreen extends StatefulWidget {
   const QuestionsScreen({
@@ -42,7 +43,7 @@ class _QuestionsScreenState extends State<QuestionsScreen> {
             Text(
               currentQuestions.text,
               style: GoogleFonts.lato(
-                color: const Color.fromARGB(255, 255, 255, 255),
+                color: AppColors.textWhite,
                 fontSize: 24,
                 fontWeight: FontWeight.bold,
               ),

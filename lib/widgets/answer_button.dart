@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:quiz/utils/colors.dart';
 
 class AnswerButton extends StatelessWidget {
   const AnswerButton({
@@ -16,8 +17,8 @@ class AnswerButton extends StatelessWidget {
       onPressed: onTap,
       style: ElevatedButton.styleFrom(
         padding: EdgeInsets.symmetric(vertical: 10, horizontal: 40),
-        backgroundColor: const Color.fromARGB(255, 72, 14, 195),
-        foregroundColor: Colors.white,
+        backgroundColor: AppColors.buttonPrimary,
+        foregroundColor: AppColors.buttonText,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadiusGeometry.circular(40),
         ),

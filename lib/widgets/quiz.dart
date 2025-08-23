@@ -3,6 +3,7 @@ import 'package:quiz/data/questions.dart';
 import 'package:quiz/screens/questions_screen.dart';
 import 'package:quiz/screens/start_screen.dart';
 import 'package:quiz/screens/result_screen.dart';
+import 'package:quiz/utils/colors.dart';
 
 class Quiz extends StatefulWidget {
   const Quiz({super.key});
@@ -54,10 +55,7 @@ class _QuizState extends State<Quiz> {
         body: Container(
           decoration: const BoxDecoration(
             gradient: LinearGradient(
-              colors: [
-                Color.fromARGB(255, 112, 19, 188),
-                Color.fromARGB(255, 146, 20, 196),
-              ],
+              colors: AppColors.backgroundGradient,
               begin: Alignment.topLeft,
               end: Alignment.bottomRight,
             ),
